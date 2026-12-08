@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **kellyosouza-art/kellyosouza-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 <img width="1131" height="679" alt="image" src="https://github.com/user-attachments/assets/6fcfc4fe-f51f-4988-a6b7-90048f011ce2" />
