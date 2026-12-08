@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 **kellyosouza-art/kellyosouza-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-<img src="capa-github.png" width="100%">
+<img src="capa-github.png.png" width="100%">
 
 
 
