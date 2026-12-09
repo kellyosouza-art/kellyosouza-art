@@ -16,14 +16,25 @@ Bem-vindo(a) ao meu GitHub!
 📚 Sempre buscando novos conhecimentos.
 gosto de aprender coisas novas e ficar no computador hehe
 
-🛠️ Linguagens e ferramentas
-Portugol
+🛠️ Linguagens e ferramentas que já vi, e estou aprendendo...
+Portugol \ visualg
+visualg web
+figma
 Python
-Dart
+sql
+Dart snippet \ flutter
+mysql
 GitHub
 
 🎯 Meu objetivo
 Adquirir experiência e crescer profissionalmente na área de tecnologia.
+
+✨ fora de casa
+gosto de ouvir musica
+assistir series e filmes
+jogar jogos
+tirar fotos de paisagens
+sair com os amigos
 
 Minha frase favorita
 𝑩𝒐𝒓𝒏 𝒕𝒐 𝒘𝒊𝒏 ♱ ⠀
